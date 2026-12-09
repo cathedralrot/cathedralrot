@@ -24,7 +24,7 @@
 
 <a href="https://cathedralrot.atabook.org/">𓆩 atabook 𓆪</a>
 <br>
-<a href="https://en.pronouns.page/@cathedrallrot">𓆩 pronouns 𓆪</a>
+<a href="https://en.pronouns.page/@cathedralrot">𓆩 pronouns 𓆪</a>
 <br>
 <a href="https://cathedrallrot.straw.page">𓆩 strawpage 𓆪</a>
 
