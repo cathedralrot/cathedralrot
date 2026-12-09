@@ -1,61 +1,212 @@
+
 <div align="center">
 
 <br>
 
-<!-- MAIN IMAGE -->
-
+<!-- MAIN BANNER -->
 <img src="4b1f316d41b9c1ab2a95eba6e159505c.gif" width="700">
 
-<br>
+<br><br>
 
-$\color{#68705A}{\textsf{𓆩 ─────────────── 𓆪}}$
-
-<br>
-
-$\color{#9A9278}{\small{\textsf{୨୧ links ୨୧}}}$
+<font color="#68705A">𓆩 ───────────────────── 𓆪</font>
 
 <br>
 
-<a href="https://theaclizpe.straw.page/">strawpage</a>
-$\color{#777D68}{\textsf{　·　}}$ <a href="https://en.pronouns.page/@cathedralrot">pronouns</a>
-$\color{#777D68}{\textsf{　·　}}$ <a href="https://cathedralrot.atabook.org/">atabook</a>
+<!-- SOCIALS + IMAGE GALLERY -->
+
+<table>
+<tr>
+<td align="center" width="50%">
+
+<font color="#9A9278" size="4">୨୧ SOCIALS ୨୧</font>
 
 <br>
 
-$\color{#68705A}{\textsf{╭────── ⋆｡°✩°｡⋆ ──────╮}}$
+<a href="https://cathedralrot.atabook.org/">𓆩 atabook 𓆪</a>
+<br>
+<a href="https://en.pronouns.page/@cathedrallrot">𓆩 pronouns 𓆪</a>
+<br>
+<a href="https://cathedrallrot.straw.page">𓆩 strawpage 𓆪</a>
+
+</td>
+
+<td align="center" width="50%">
+
+<!-- IMAGE PLACEHOLDER 1 -->
+<img src="YOUR_IMAGE_URL" width="180">
 
 <br>
 
-$\color{#858A70}{\small{\textit{ꔫ BYI. ꔫ}}}$
+<!-- IMAGE PLACEHOLDER 2 -->
+<img src="YOUR_IMAGE_URL" width="180">
+
+</td>
+</tr>
+</table>
 
 <br>
 
-$\color{#AAA58D}{\tiny{\textsf{I am neurodivergant, I find it really hard sometimes to understand tone, social ques and I can be pretty dry so keep that in mind before interacting. I won't try to be any less dry.}}}$
+<font color="#68705A">╭───────────────────╮</font>
 
 <br>
 
-$\color{#AAA58D}{\tiny{\textsf{A BLUNT PERSON. I am not ever trying to maliciously hurt your feelings, I just will not suger coat myself.}}}$
+
+
+<details>
+<summary><b>୨୧ PONYTOWN ୨୧</b></summary>
+
+<div align="center">
 
 <br>
 
-$\color{#AAA58D}{\tiny{\textsf{I won't chase people. if you want to talk or sit, walk over and ask.}}}$
+<font color="#858A70">𓆩 SKIN ETIQUETTE 𓆪</font>
+
+Don't copy my skins. Inspiration is one thing, but please ask for permission.
 
 <br>
 
-$\color{#AAA58D}{\tiny{\textsf{Please DNI if you dislike Dazai Osamu, (or at least don't mention it around me. He is a huge comfort of mine and I deeply see myself in him.)}}}$
+<font color="#858A70">𓆩 INTERACTIONS 𓆪</font>
+
+I won't accept party or friend requests out of the blue.
+
+Feel free to INT freely!
+
+C+H is preferred for friends or comfort characters only, UNLESS you ask me beforehand.
+
+Whispers are preferred because I am consistently going through tabs and may not even be on Ponytown at that given moment.
+
+<br><br>
+
+</div>
+</details>
 
 <br>
 
-$\color{#AAA58D}{\tiny{\textsf{INT freely but only C+H if you ask me beforehand or are a mutual/close friend (Odas or any dark era pony c+h whenever, ily guys trust.)}}}$
+<!-- OTHER INFORMATION -->
+
+<details>
+<summary><b>୨୧ MORE INFORMATION ୨୧</b></summary>
+
+<div align="center">
 
 <br>
 
-$\color{#68705A}{\textsf{╰────── ⋆｡°✩°｡⋆ ──────╯}}$
+<font color="#858A70">𓆩 INTERESTS 𓆪</font>
+
+<br>
+My current interests consist of Roblox/Minecraft ARGs/Horror series and overall darker lore media in general.
+
+<br><br>
+
+<font color="#858A70">𓆩 FAVORITE CHARACTERS 𓆪</font>
+
+<br>
+Spoke (UU), Commander (UU), Dazai (BSD), Rimbaud (BSD), Sunny (OMORI), Shizuo (DURARARA!!), Thomas (^_^), Namgyu (SQUIDGAMES), ETC.
+
+(Spoke, Commander, Regect, Dazai, & Thomas are all major comfort characters of mine.)
+
+<br><br>
+
+<font color="#858A70">𓆩 FANDOMS 𓆪</font>
+
+<br>
+BSD, Vinland Saga, LifeSteal, Unstable SMP, Omori, Hannibal, Durarara!!, Squid Games, Foresaken, Phighting!, House M.D, Evangelion, Trigun, Moriarty the Patriot, Jujutsu Kaisen, Mouse, The Umbrella Academy, Dexter, AOUAD, Alice In Borderland, Monster, and likely way more.
+
+<br><br>
+
+</div>
+</details>
 
 <br>
 
-$\color{#8A8773}{\textsf{𓂃 ࣪˖ ִֶָ𐀔 𓂃 ࣪˖ ִֶָ𐀔}}$
+<!-- BYI -->
+
+<details>
+<summary><b>୨୧ BEFORE YOU INTERACT ୨୧</b></summary>
+
+<div align="center">
 
 <br>
+
+<font color="#858A70">𓆩 NEURODIVERGENCE 𓆪</font>
+
+I am neurodivergent. I find it really hard sometimes to understand tone, social cues and I can be pretty dry, so keep that in mind before interacting. I won't try to be any less dry.
+
+<br>
+
+<font color="#858A70">𓆩 A BLUNT PERSON 𓆪</font>
+
+I am not ever trying to maliciously hurt your feelings, I just will not sugarcoat myself.
+
+<br>
+
+<font color="#858A70">𓆩 I WON'T CHASE PEOPLE 𓆪</font>
+
+If you want to talk or sit, walk over and ask.
+
+<br>
+
+<font color="#858A70">𓆩 HEAVY DAZAI KIN 𓆪</font>
+
+Please DNI if you dislike Dazai Osamu (or at least don't mention it around me). He is a huge comfort of mine and I deeply see myself in him.
+
+<br><br>
+
+</div>
+</details>
+
+<br>
+
+<!-- DNI -->
+
+<details>
+<summary><b>୨୧ DO NOT INTERACT ୨୧</b></summary>
+
+<div align="center">
+
+<br>
+
+-If you are under 17 and trying to be friends. Simple interactions are fine.
+<br>
+
+-Dazai doubles are fine. Just don't be a weirdo about it.
+<br>
+
+-Don't force ships onto me. I'll leave or likely hide you.
+<br>
+
+-If you are racist, homophobic, transphobic, ableist, or misogynistic.
+<br>
+
+-If engaged in targeted harassment, drama (without reason), or ship hate.
+<br>
+
+-Opinions are opinions. I don't care if yours differ unless you make them everyone else's problem.
+<br>
+
+-If you joke about pedophilia, S/A, or anything along those lines.
+<br>
+
+-If you consistently push these or other boundaries (and you can't respect that "no" is a complete sentence).
+<br>
+
+-If you expect immediate replies or get upset when I need space.
+<br>
+
+-If you repeatedly vent or trauma dump without asking first.
+
+<br><br>
+
+</div>
+</details>
+
+<br>
+
+<font color="#68705A">╰────────────────────╯</font>
+
+<br><br>
+
+<!-- OPTIONAL BOTTOM DECORATION -->
+<!-- <img src="YOUR_IMAGE_URL" width="400"> -->
 
 </div>
