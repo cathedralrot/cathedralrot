@@ -33,12 +33,11 @@
 <td align="center" width="50%">
 
 <!-- IMAGE PLACEHOLDER 1 -->
-<img src="YOUR_IMAGE_URL" width="180">
+<img src="spoke-spokeishere.gif" width="180">
 
 <br>
 
-<!-- IMAGE PLACEHOLDER 2 -->
-<img src="YOUR_IMAGE_URL" width="180">
+
 
 </td>
 </tr>
