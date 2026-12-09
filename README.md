@@ -4,7 +4,7 @@
 <br>
 
 <!-- MAIN BANNER -->
-<img src="4b1f316d41b9c1ab2a95eba6e159505c.gif" width="700">
+<img src="spokeishere-lifesteal-smp.gif" width="200">
 
 <br><br>
 
