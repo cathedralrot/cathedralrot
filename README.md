@@ -18,7 +18,7 @@
 <tr>
 <td align="center" width="50%">
 
-<font color="#9A9278" size="4">୨୧ SOCIALS ୨୧</font>
+<font color="#9A9278" size="4">୨୧ LINKS ୨୧</font>
 
 <br>
 
