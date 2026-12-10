@@ -8,6 +8,8 @@
 
 <br><br>
 
+I NEED MORE PONYTOWN FRIENDS PLEASEE. (16+)
+
 <font color="#68705A">𓆩 ───────────────────── 𓆪</font>
 
 <br>
@@ -171,7 +173,7 @@ Please DNI if you dislike Dazai Osamu OR UU Spoke. (At least don't mention it ar
 
 <br>
 
--If you are under 17 and trying to be friends. Simple interactions are fine.
+-If you are under 16 and trying to be friends. Simple interactions are fine.
 <br>
 
 -Dazai & Spoke doubles are fine. Just don't be a weirdo about it.
