@@ -64,6 +64,12 @@ Don't copy my skins. Inspiration is one thing, but please ask for permission.
 
 <br>
 
+I would love to receive Spoke and/or Dazai gifts! I also do pony trades, much appreciated if so!
+
+(Whisper me to let me know.)
+
+<br>
+
 <font color="#858A70">𓆩 INTERACTIONS 𓆪</font>
 
 I won't accept party or friend requests out of the blue.
