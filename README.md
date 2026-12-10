@@ -145,9 +145,9 @@ If you want to talk or sit, walk over and ask.
 
 <br>
 
-<font color="#858A70">𓆩 HEAVY DAZAI KIN 𓆪</font>
+<font color="#858A70">𓆩 HEAVY DAZAI & SPOKE KIN 𓆪</font>
 
-Please DNI if you dislike Dazai Osamu (or at least don't mention it around me). He is a huge comfort of mine and I deeply see myself in him.
+Please DNI if you dislike Dazai Osamu OR UU Spoke. (At least don't mention it around me.) They are a huge comfort of mine and I deeply see myself in them both.
 
 <br><br>
 
@@ -168,7 +168,7 @@ Please DNI if you dislike Dazai Osamu (or at least don't mention it around me). 
 -If you are under 17 and trying to be friends. Simple interactions are fine.
 <br>
 
--Dazai doubles are fine. Just don't be a weirdo about it.
+-Dazai & Spoke doubles are fine. Just don't be a weirdo about it.
 <br>
 
 -Don't force ships onto me. I'll leave or likely hide you.
