@@ -78,7 +78,7 @@ I won't accept party or friend requests out of the blue.
 
 Feel free to INT freely!
 
-Mapiccs & Planets INT NOW!!!!!
+Mapiccs, Commanders & Planets INT NOW!!!!!
 
 C+H is preferred for friends or comfort characters only, UNLESS you ask me beforehand.
 
@@ -114,7 +114,7 @@ Spoke (UU), Commander (UU), Dazai (BSD), Rimbaud (BSD), Sunny (OMORI), Shizuo (D
 
 (Spoke, Commander, Regect, Dazai, & Thomas are all major comfort characters of mine.)
 
-MY FAVORITE DUOS ARE PRIDE DUO AND DEVIOUS DUO
+MY FAVORITE DUOS ARE PRIDE DUO, UNSPOKEN DUO AND DEVIOUS DUO
 sigh.. pleease int if you like those duos #comfort duos.
 
 <br><br>
